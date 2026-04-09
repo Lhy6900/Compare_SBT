@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+log/
+artifacts/
+
+*.mp4
+*.npz
+*.pkl
+
+plot/*.svg
+plot/*.csv
+
+MUJOCO_LOG.TXT
